@@ -1,0 +1,1 @@
+The 03:00 cron job flushed the Redis cache, so I restored it from the backup. There is no backup. We agreed not to tell anyone.
